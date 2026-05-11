@@ -1,0 +1,13 @@
+apt_packages:
+  - chromium
+  - vim
+  - gnome-tweaks
+  - tmux
+  - git-all
+  - dconf-editor
+  - deja-dup
+  - timeshift
+  - doublecmd-gtk
+  - remmina
+  - keepassxc
+  - ansible-collection-community-general.noarch

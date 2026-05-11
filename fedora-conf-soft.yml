@@ -1,0 +1,18 @@
+---
+- name: Install packages for apt and snap
+  hosts: localhost
+  vars_files:
+    - ./vars/dnf-packages.yml
+    - ./vars/flatpak-packages.yml
+  tasks:
+    - name: Install dnf apps
+      become: yes
+      ansible.builtin.dnf:
+        name: "{{ apt_packages }}"
+      tags: dnf
+    - name: Install flatpack packages
+      community.general.flatpak:
+        name: "{{ flatpak_apps }}"
+        method: system
+        remote: flathub
+      tags: flatpak

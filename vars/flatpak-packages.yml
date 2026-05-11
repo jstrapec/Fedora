@@ -1,0 +1,4 @@
+flatpak_apps:
+  - com.github.tchx84.Flatseal
+  - com.mattjakeman.ExtensionManager
+  - be.alexandervanhee.gradia
